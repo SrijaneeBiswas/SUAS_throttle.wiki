@@ -14,5 +14,6 @@ The three ROS packages in this repository (rosflight, rosflight_plugins, rosplan
 
 The GC and OBC communicate over a WiFi network created using the Ubiquiti Rocket and Bullet Modules. Former is the router that is connected to the GC and the latter is connected to the OBC. On each of the devices, we define a static IP address, which needs to be updated in their respective 'bashrc' files to enable a Master-Slave configuration. Following is a link with instructions for setting up the Master-Slave configuration.
 
+https://uc.box.com/s/eggim5gqd9vne3y4z9nq96pf3qtnq2nv
 
 Here, the Odroid acts as the Master and the ground station acts as the Slave. The given diagram depicts our ROS architecture - https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/images_suas/workspace.png
