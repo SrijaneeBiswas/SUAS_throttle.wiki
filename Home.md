@@ -10,9 +10,9 @@ https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/rosflight_bmp280.hex
 
 Instructions on how to flash the firmware can be found on their website at http://docs.rosflight.org/en/latest/user-guide/autopilot-setup/
 
-The three ROS packages in this repository (rosflight, rosflight_plugins, rosplane) can be used as it is after one has created their own ROS workspace using http://wiki.ros.org/catkin/Tutorials/create_a_workspace. Of course, one needs to run 'catkin_make' inside the workspace but outside the 'src' folder to save all the changes after having downloaded the package. Details regarding the packages can be found in the Commit section for the same.
+Guide on how to create a ROS workspace can be found at http://wiki.ros.org/catkin/Tutorials/create_a_workspace. After that, the three ROS packages in this repository (rosflight, rosflight_plugins, rosplane) can be downloaded inside the 'src' folder of the workspace. Then, we run 'catkin_make' inside the workspace but outside the 'src' folder to save all the changes and build the packages. Details regarding the packages can be found in the Commit section for the same.
 
-The GC and OBC communicate over a WiFi network created using the Ubiquiti Rocket and Bullet Modules. Former is the router that is connected to the GC and the latter is connected to the OBC. On each of the devices, we define a static IP address, which needs to be updated in their respective 'bashrc' files to enable a Master-Slave configuration. Following is a link with instructions for setting up the Master-Slave configuration.
+The GC and OBC communicate over a WiFi network created using the Ubiquiti Rocket and Bullet M5 modules. Former is the router that is connected to the GC and the latter is connected to the OBC. On each of the devices, we define a static IP address, which needs to be updated in their respective 'bashrc' files to enable a Master-Slave configuration. Following is a link with instructions for setting up the Master-Slave configuration.
 
 https://uc.box.com/s/eggim5gqd9vne3y4z9nq96pf3qtnq2nv
 
