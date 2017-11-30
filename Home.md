@@ -17,3 +17,9 @@ The GC and OBC communicate over a WiFi network created using the Ubiquiti Rocket
 https://uc.box.com/s/eggim5gqd9vne3y4z9nq96pf3qtnq2nv
 
 Here, the Odroid acts as the Master and the ground station acts as the Slave. The given diagram depicts our ROS architecture - https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/images_suas/workspace.png
+
+****RESULTS****
+Video Link for Simulation results - https://youtu.be/v0qunag2IU4
+True vs Estimated Plots for 
+
+https://youtu.be/4y7lbENprW0
