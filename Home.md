@@ -21,6 +21,7 @@ Here, the Odroid acts as the Master and the ground station acts as the Slave. Th
 ****RESULTS****
 
 Video Link for Simulation results - https://youtu.be/v0qunag2IU4
+
 True vs Estimated Plots for Simulation results:
 https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/images_suas/Position%20Plots%202.jpg
 https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/images_suas/AngularRates2.jpg
