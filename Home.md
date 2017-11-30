@@ -19,7 +19,12 @@ https://uc.box.com/s/eggim5gqd9vne3y4z9nq96pf3qtnq2nv
 Here, the Odroid acts as the Master and the ground station acts as the Slave. The given diagram depicts our ROS architecture - https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/images_suas/workspace.png
 
 ****RESULTS****
-Video Link for Simulation results - https://youtu.be/v0qunag2IU4
-True vs Estimated Plots for 
 
-https://youtu.be/4y7lbENprW0
+Video Link for Simulation results - https://youtu.be/v0qunag2IU4
+True vs Estimated Plots for Simulation results:
+https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/images_suas/Position%20Plots%202.jpg
+https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/images_suas/AngularRates2.jpg
+https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/images_suas/vg_chi2.jpg
+https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/images_suas/traj.jpg
+
+Video Link for Hardware in the Loop results with everything running on the Odroid - https://youtu.be/4y7lbENprW0
