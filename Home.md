@@ -29,3 +29,5 @@ https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/images_suas/vg_chi2.
 https://github.com/SrijaneeBiswas/SUAS_throttle/blob/master/images_suas/traj.jpg
 
 Video Link for Hardware in the Loop results with everything running on the Odroid - https://youtu.be/4y7lbENprW0
+
+Video Link for Outdoor GPS Test Results - https://www.youtube.com/watch?v=o09PzCn5SkM
